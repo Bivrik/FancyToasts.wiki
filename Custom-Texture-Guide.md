@@ -41,7 +41,10 @@ Now, as you have a `texture`, you need `data` for it. For now, there is not too 
 > Guide into using custom textures
 
 ### Where to download
-For now, there is no official place to download or upload custom textures. Though, you can share your custom textures with your friends, or create them specifically for modpacks.
+For now, there is no official place to download or upload custom textures. Though, you can:
+* Share textures directly with friends.
+* Include them in modpacks.
+* Post them on community forums.
 
 ### How to install
 All custom textures are stored in the `config` folder of the mod. It located on the path:
