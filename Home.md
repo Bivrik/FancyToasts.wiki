@@ -1,8 +1,4 @@
 # Official Fancy Toasts Wiki
-Welcome! This is the main page, where you can find information as a player, or as a creator about the mod
+Welcome! This is the main page, where you can find links to all guides that you may need. Every page has information about creation and using
 
 # Guides
-
-## For users
-
-## For creators
