@@ -13,13 +13,13 @@ First of all, you'll need a `texture` file itself. You can get this [template](h
 
 * **Background** is main part of the toast, where text is displayed. Doesn't have variations for advancement types. It should be quite dark, because the text is mainly white.
 * **Banners** are the main part of difference among advancement types. Has no text or items over it, displayed only for more decoration.
-  * `White` "Banner 1" represents `TASK`
-  * `Cyan` "Banner 2" represents `GOAL`
-  * `Gold` "Banner 3" represents `CHALLENGE`
+  * "Banner 1" represents `TASK`
+  * "Banner 2" represents `GOAL`
+  * "Banner 3" represents `CHALLENGE`
 * **Icons** are the item's backgrounds, which support advancement types as well as Banners. It shouldn't be a bright or dark color, because it renders item over it.
-  * `White` "Icon 1" represents `TASK`
-  * `Cyan` "Icon 2" represents `GOAL`
-  * `Gold` "Icon 3" represents `CHALLENGE`
+  * "Icon 1" represents `TASK`
+  * "Icon 2" represents `GOAL`
+  * "Icon 3" represents `CHALLENGE`
 * **Plaque** is the smallest part of the texture. Exists only for more uniqueness, and serves as the icing on the cake.
 
 Rename your `texture` as you want it to be. For example: `dark_fantasy.png`
@@ -41,5 +41,11 @@ Now, as you have a `texture`, you need `data` for it. For now, there is not too 
 > Guide into using custom textures
 
 ### Where to download
+For now, there is no official place to download or upload custom textures. Though, you can share your custom textures with your friends, or create them specifically for modpacks.
 
 ### How to install
+All custom textures are stored in the `config` folder of the mod. It located on the path:
+```
+./minecraft/config/fancytoasts/textures/
+```
+So, after creating or downloading custom texture, you should put `texture` and `data` inside that folder. They will appear as soon as you re-open Config Menu inside game. No game restart needed.
