@@ -22,7 +22,7 @@ First of all, you'll need a `texture` file itself. You can get this [template](h
   * "Icon 3" represents `CHALLENGE`
 * **Plaque** is the smallest part of the texture. Exists only for more uniqueness, and serves as the icing on the cake.
 
-Rename your `texture` as you want it to be. For example: `dark_fantasy.png`
+Rename your `texture` with descriptive name. For example: `dark_fantasy.png`
 
 ### Json
 Now, as you have a `texture`, you need `data` for it. For now, there is not too much information, but it already helps to identify your work. Create `.json` file with the name of `texture`, for example: `dark_fantasy.json`. Now let's break down everything, that can be used as `data`:
