@@ -1,8 +1,7 @@
 # Getting started
 
 ### Basic concept
-All custom textures has their `texture` and `data`. For now, mod supports only `.png` textures, which are also have to be `256x256` pixels. To "link" texture and data, these files have to be named the same. For example: `my_texture.png` and `my_texture.json`. If one of the files is missing, then it won't be available in the mo
-d and Config Menu.
+All custom textures has their `texture` and `data`. For now, mod supports only `.png` textures, which are also have to be `256x256` pixels. To "link" texture and data, these files have to be named the same. For example: `my_texture.png` and `my_texture.json`. If one of the files is missing, then it won't be available in the mod and Config Menu.
 
 ### Example
 You can download an official `.zip` file example with custom texture: [sticky_stick.zip](https://github.com/user-attachments/files/21987272/sticky_stick.zip)
