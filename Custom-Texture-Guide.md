@@ -4,7 +4,7 @@
 All custom textures has their `texture` and `data`. For now, mod supports only `.png` textures, which are also have to be `256x256` pixels. To "link" texture and data, these files have to be named the same. For example: `my_texture.png` and `my_texture.json`. If one of the files is missing, then it won't be available in the mod and Config Menu.
 
 ### Example
-You can download an official `.zip` file example with custom texture: [sticky_stick.zip](https://github.com/user-attachments/files/21987272/sticky_stick.zip)
+You can download an "official" `.zip` file example with custom texture: [sticky_stick.zip](https://github.com/user-attachments/files/21987272/sticky_stick.zip)
 
 # Creating
 > Guide into custom texture creation 
@@ -32,13 +32,15 @@ Now, as you have a `texture`, you need `data` for it. For now, there is not too 
 
 ```json
 {
-  "name": "Omega"
-  "author": "Bivrik"
+  "name": "Omega",
+  "author": "Bivrik",
+  "description: "An interesting description for players",
 }
 ```
 
-* `name` is texture's name, that is showed in the Config Menu. Does not support translations yet.
-* `author` is texture's author, that is showed under the cycle button with textures.
+* `name` used for displaying name of texture and for search in textures list
+* `author` displayed in the info list about texture
+* `description` displayed in the info list about texture
 
 # Using
 > Guide into using custom textures
