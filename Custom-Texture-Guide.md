@@ -34,7 +34,7 @@ Now, as you have a `texture`, you need `data` for it. For now, there is not too 
 {
   "name": "Omega",
   "author": "Bivrik",
-  "description": "An interesting description for players",
+  "description": "An interesting description for players"
 }
 ```
 
