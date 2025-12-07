@@ -7,7 +7,7 @@ Textures are the main way of customization for an advancement toast for now. It 
 All textures has their `texture` and `data`. `texture` is responsible for its own texture and has an established layout for every element. `data` has... well, data about texture, basic information like its name, description and author.
 
 # Built-in Textures
-There are textures, that are built-in for every version. To change a texture, all you need to do is to open a Config menu (through a keybind, which is by default is `k` or through a mod viewer. There would be a Visual Settings button which is main purpose to change visual (or audio) preferences. There would be a list with all the available options. You can click on the texture to preview its description, or double-click to select.
+There are textures, that are built-in for every version. To change a texture, all you need to do is to open a Config menu (through a keybind, which is by default is `k` or through a mod viewer. There would be a Visual Settings button which is main purpose to change visual (or audio) preferences), and there would be a list with all the available options. You can click on the texture to preview its description, or double-click to select.
 
 ## Possible Questions
 
